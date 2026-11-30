@@ -1,5 +1,7 @@
 # E-commerce-manual-testing
-**My first repository on GitHub!**
+
+**Manual Testing Portfolio | 17 E-commerce Test Cases | Functional Testing | QA**
+
 As part of my learning journey in Software Testing, I worked on a manual testing project where I explored different functionalities of an e-commerce website.
 I created and executed 17 test cases to check whether the website features were working as expected. During the testing process, I compared actual results with expected results and recorded the outcomes, including both successful and failed test cases.
 
